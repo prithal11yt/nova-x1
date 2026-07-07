@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:I[30237,["/nova-x1/_next/static/chunks/1cedbb37ab2f747c.js"],"default"]
+3:I[61442,["/nova-x1/_next/static/chunks/1cedbb37ab2f747c.js"],"default"]
+4:I[92842,["/nova-x1/_next/static/chunks/b188507450a8876d.js"],"default"]
+5:I[93515,["/nova-x1/_next/static/chunks/b188507450a8876d.js"],"default"]
+6:I[67594,["/nova-x1/_next/static/chunks/b188507450a8876d.js"],"default"]
+7:I[41340,["/nova-x1/_next/static/chunks/b188507450a8876d.js"],"default"]
+8:I[22787,["/nova-x1/_next/static/chunks/b188507450a8876d.js"],"default"]
+9:I[8820,["/nova-x1/_next/static/chunks/b188507450a8876d.js"],"default"]
+a:I[33380,["/nova-x1/_next/static/chunks/b188507450a8876d.js"],"default"]
+b:I[97008,["/nova-x1/_next/static/chunks/b188507450a8876d.js"],"default"]
+c:I[96725,["/nova-x1/_next/static/chunks/b188507450a8876d.js"],"default"]
+d:I[16838,["/nova-x1/_next/static/chunks/b188507450a8876d.js"],"default"]
+e:I[47170,["/nova-x1/_next/static/chunks/1cedbb37ab2f747c.js"],"OutletBoundary"]
+10:I[70457,["/nova-x1/_next/static/chunks/1cedbb37ab2f747c.js"],"AsyncMetadataOutlet"]
+12:I[47170,["/nova-x1/_next/static/chunks/1cedbb37ab2f747c.js"],"ViewportBoundary"]
+14:I[47170,["/nova-x1/_next/static/chunks/1cedbb37ab2f747c.js"],"MetadataBoundary"]
+15:"$Sreact.suspense"
+17:I[74649,[],"default"]
+:HL["/nova-x1/_next/static/chunks/7c5c138f5df2e88f.css","style"]
+:HL["/nova-x1/_next/static/media/797e433ab948586e-s.p.29207c2f.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/nova-x1/_next/static/media/caa3a2e1cccd8315-s.p.3b6cae6d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"P":null,"b":"VMSVnSWuwdVG5p7JMI6cw","p":"/nova-x1","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/nova-x1/_next/static/chunks/7c5c138f5df2e88f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__variable antialiased","children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L4",null,{"children":["$","main",null,{"className":"grain relative","children":[["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{}],["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{}],["$","$Ld",null,{}]]}]}],[["$","script","script-0",{"src":"/nova-x1/_next/static/chunks/b188507450a8876d.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$Lf",["$","$L10",null,{"promise":"$@11"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$L12",null,{"children":"$L13"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L14",null,{"children":["$","div",null,{"hidden":true,"children":["$","$15",null,{"fallback":null,"children":"$L16"}]}]}]]}],false]],"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/nova-x1/_next/static/chunks/7c5c138f5df2e88f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"s":false,"S":true}
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+f:null
+18:I[49744,["/nova-x1/_next/static/chunks/1cedbb37ab2f747c.js"],"IconMark"]
+11:{"metadata":[["$","title","0",{"children":"NOVA X1 — The Future of Running"}],["$","meta","1",{"name":"description","content":"A cinematic scroll-driven story of the NOVA X1 performance running shoe. Built with GSAP, ScrollTrigger and Lenis."}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.0b3bf435.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","3",{}]],"error":null,"digest":"$undefined"}
+16:"$11:metadata"
